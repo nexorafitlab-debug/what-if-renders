@@ -1,0 +1,23 @@
+{
+ "title": "How to Determine a Woman's Personality by How She Sits",
+ "aspect": "16:9",
+ "bars": 0,
+ "captions": false,
+ "duration": 695.63,
+ "fps": 60,
+ "loudness": -14,
+ "resolution": "720p",
+ "style": "dusk",
+ "fadeIn": 0.15,
+ "fadeOut": 0.6,
+ "script": "input/script.txt",
+ "voiceover": "input/voiceover.wav",
+ "music": {
+  "enabled": true,
+  "gainDb": -18
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ }
+}

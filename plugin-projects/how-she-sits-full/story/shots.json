@@ -1,0 +1,5624 @@
+{
+ "title": "How to Determine a Woman's Personality by How She Sits",
+ "duration": 695.63,
+ "music": [
+  {
+   "start": 0,
+   "end": 77.04,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 77.04,
+   "end": 278.52,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 278.52,
+   "end": 501.6,
+   "mood": "wonder",
+   "intensity": 0.35
+  },
+  {
+   "start": 501.6,
+   "end": 644.12,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 644.12,
+   "end": 695.63,
+   "mood": "calm",
+   "intensity": 0.3
+  }
+ ],
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 3.28,
+   "line": "She sits down across from you, adjusts her coat,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.8,
+     "name": "paper",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s002",
+   "start": 3.28,
+   "end": 6.44,
+   "line": "and crosses her ankles before she even says hello.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.74,
+     "name": "thud",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s003",
+   "start": 6.44,
+   "end": 8.64,
+   "line": "Knees together. Leaning in.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.21,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s004",
+   "start": 8.64,
+   "end": 11.96,
+   "line": "Perched on the edge. Most men ignore it...",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.83,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s005",
+   "start": 11.96,
+   "end": 14.74,
+   "line": "or read far too much into it.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.53,
+     "name": "counter",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s006",
+   "start": 14.74,
+   "end": 18.0,
+   "line": "So can you determine a woman's personality by how she",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.79,
+     "name": "pop",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s007",
+   "start": 18.0,
+   "end": 20.76,
+   "line": "sits? Not from one pose.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.52,
+     "name": "blip",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s008",
+   "start": 20.76,
+   "end": 23.24,
+   "line": "Anyone who promises that is selling you a shortcut.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.36,
+     "name": "pop",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s009",
+   "start": 23.24,
+   "end": 26.64,
+   "line": "But her sitting style can offer clues about",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.87,
+     "name": "blip",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s010",
+   "start": 26.64,
+   "end": 28.82,
+   "line": "comfort, self-presentation,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.2,
+     "name": "tick",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s011",
+   "start": 28.82,
+   "end": 32.48,
+   "line": "attention, and the state she is in right now.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 2.01,
+     "name": "swish",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s012",
+   "start": 32.48,
+   "end": 35.76,
+   "line": "Today: seven sitting styles, what each can signal,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.8,
+     "name": "paper",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s013",
+   "start": 35.76,
+   "end": 37.74,
+   "line": "and what else could explain it.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s014",
+   "start": 37.74,
+   "end": 41.24,
+   "line": "Stay for style seven, the one most men misread.",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "ding",
+     "gain": -28,
+     "seed": 3
+    },
+    {
+     "at": 1.93,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s015",
+   "start": 41.24,
+   "end": 43.6,
+   "line": "This is education only, not medical",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.3,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s016",
+   "start": 43.6,
+   "end": 45.66,
+   "line": "or psychological advice.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.13,
+     "name": "counter",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s017",
+   "start": 45.66,
+   "end": 47.9,
+   "line": "Brief behavior can carry real clues.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.23,
+     "name": "pop",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s018",
+   "start": 47.9,
+   "end": 51.38,
+   "line": "Ambady and Rosenthal, in nineteen ninety-two,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.91,
+     "name": "blip",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s019",
+   "start": 51.38,
+   "end": 54.84,
+   "line": "found that short samples of expressive behavior predicted some",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.9,
+     "name": "pop",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s020",
+   "start": 54.84,
+   "end": 57.64,
+   "line": "outcomes better than chance. But Fleeson,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.54,
+     "name": "blip",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s021",
+   "start": 57.64,
+   "end": 60.94,
+   "line": "in two thousand one, showed the same person behaves across a",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.81,
+     "name": "tick",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s022",
+   "start": 60.94,
+   "end": 63.54,
+   "line": "wide range from moment to moment.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.43,
+     "name": "swish",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s023",
+   "start": 63.54,
+   "end": 65.92,
+   "line": "Patterns beat one pose.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.31,
+     "name": "paper",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s024",
+   "start": 65.92,
+   "end": 69.08,
+   "line": "Posture is a snapshot, not a permanent label,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.74,
+     "name": "thud",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s025",
+   "start": 69.08,
+   "end": 71.44,
+   "line": "and it changes with temperature, chair,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.3,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s026",
+   "start": 71.44,
+   "end": 74.32,
+   "line": "clothing, and moment. Keep that rule in mind,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.58,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s027",
+   "start": 74.32,
+   "end": 76.98,
+   "line": "and every style becomes more useful.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.46,
+     "name": "counter",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s028",
+   "start": 76.98,
+   "end": 79.64,
+   "line": "Style one: knees together, ankles crossed",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "ding",
+     "gain": -28,
+     "seed": 3
+    },
+    {
+     "at": 1.46,
+     "name": "pop",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s029",
+   "start": 79.64,
+   "end": 83.16,
+   "line": "or tucked. This is the polished seat.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.94,
+     "name": "blip",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s030",
+   "start": 83.16,
+   "end": 86.54,
+   "line": "She looks contained, neat, and aware of how she is presenting",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.86,
+     "name": "pop",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s031",
+   "start": 86.54,
+   "end": 88.96,
+   "line": "herself. In a cafe, at dinner,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.33,
+     "name": "blip",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s032",
+   "start": 88.96,
+   "end": 92.46,
+   "line": "or in a formal room, it can signal social awareness.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.93,
+     "name": "tick",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s033",
+   "start": 92.46,
+   "end": 94.84,
+   "line": "She may be thinking about manners, clothing,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.31,
+     "name": "swish",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s034",
+   "start": 94.84,
+   "end": 98.64,
+   "line": "the setting, or simply the picture she wants to present.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 2.09,
+     "name": "paper",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s035",
+   "start": 98.64,
+   "end": 100.94,
+   "line": "Some men misread this as shy.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.26,
+     "name": "thud",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s036",
+   "start": 100.94,
+   "end": 103.38,
+   "line": "Others misread it as cold.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.34,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s037",
+   "start": 103.38,
+   "end": 106.06,
+   "line": "Slow down. A skirt, a dress,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.47,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s038",
+   "start": 106.06,
+   "end": 108.52,
+   "line": "a narrow chair, cold air,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.35,
+     "name": "counter",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s039",
+   "start": 108.52,
+   "end": 111.7,
+   "line": "culture, family habit, or years of being",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.75,
+     "name": "pop",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s040",
+   "start": 111.7,
+   "end": 114.88,
+   "line": "taught to take up less space can produce the exact",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.75,
+     "name": "blip",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s041",
+   "start": 114.88,
+   "end": 117.92,
+   "line": "same posture. Vrugt and Luyerink,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.67,
+     "name": "pop",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s042",
+   "start": 117.92,
+   "end": 121.26,
+   "line": "in two thousand, found posture is judged through gender",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.84,
+     "name": "blip",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s043",
+   "start": 121.26,
+   "end": 123.94,
+   "line": "stereotypes. It is trained by room,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.47,
+     "name": "tick",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s044",
+   "start": 123.94,
+   "end": 127.44,
+   "line": "clothes, and culture, not proved by biology.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.93,
+     "name": "swish",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s045",
+   "start": 127.44,
+   "end": 130.64,
+   "line": "So what should you notice? Whether she stays contained",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.76,
+     "name": "paper",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s046",
+   "start": 130.64,
+   "end": 132.74,
+   "line": "after she relaxes.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.16,
+     "name": "thud",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s047",
+   "start": 132.74,
+   "end": 135.84,
+   "line": "If her shoulders drop and she turns toward you,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.7,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s048",
+   "start": 135.84,
+   "end": 138.78,
+   "line": "the first pose was probably presentation.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.62,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s049",
+   "start": 138.78,
+   "end": 142.2,
+   "line": "If she stays tight, respect the pace and make the space",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.88,
+     "name": "counter",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s050",
+   "start": 142.2,
+   "end": 144.66,
+   "line": "feel easy. Style two:",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "ding",
+     "gain": -28,
+     "seed": 3
+    },
+    {
+     "at": 1.35,
+     "name": "pop",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s051",
+   "start": 144.66,
+   "end": 147.56,
+   "line": "legs crossed at the knee, with her body angled.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.6,
+     "name": "blip",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s052",
+   "start": 147.56,
+   "end": 149.78,
+   "line": "This often looks poised.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.22,
+     "name": "pop",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s053",
+   "start": 149.78,
+   "end": 152.94,
+   "line": "One leg over the other, torso turned slightly,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.74,
+     "name": "blip",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s054",
+   "start": 152.94,
+   "end": 155.66,
+   "line": "chin level, attention selective.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.5,
+     "name": "tick",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s055",
+   "start": 155.66,
+   "end": 159.2,
+   "line": "The important part is not the crossed leg by itself.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.95,
+     "name": "swish",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s056",
+   "start": 159.2,
+   "end": 161.42,
+   "line": "It is the angle of the whole body.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.22,
+     "name": "paper",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s057",
+   "start": 161.42,
+   "end": 163.64,
+   "line": "If her knees, torso,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.22,
+     "name": "thud",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s058",
+   "start": 163.64,
+   "end": 166.62,
+   "line": "face, and conversation keep turning toward you,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.64,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s059",
+   "start": 166.62,
+   "end": 168.96,
+   "line": "she may be giving you focused attention.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.29,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s060",
+   "start": 168.96,
+   "end": 171.2,
+   "line": "If she angles away, checks the room,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.23,
+     "name": "counter",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s061",
+   "start": 171.2,
+   "end": 173.96,
+   "line": "and answers while her body prepares to leave,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.52,
+     "name": "pop",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s062",
+   "start": 173.96,
+   "end": 176.1,
+   "line": "she may be less available in that moment.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.18,
+     "name": "blip",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s063",
+   "start": 176.1,
+   "end": 179.48,
+   "line": "Body-language videos claim her top foot points",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.86,
+     "name": "pop",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s064",
+   "start": 179.48,
+   "end": 182.7,
+   "line": "toward the man she wants. There is no reliable magic",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.77,
+     "name": "blip",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s065",
+   "start": 182.7,
+   "end": 185.9,
+   "line": "in a shoe. Chair angle and comfort explain most",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.76,
+     "name": "tick",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s066",
+   "start": 185.9,
+   "end": 187.96,
+   "line": "of it. Read the cluster.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.13,
+     "name": "swish",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s067",
+   "start": 187.96,
+   "end": 189.88,
+   "line": "Gaze. Torso. Distance.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s068",
+   "start": 189.88,
+   "end": 193.18,
+   "line": "Voice. And especially change.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.82,
+     "name": "thud",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s069",
+   "start": 193.18,
+   "end": 196.4,
+   "line": "Did she uncross and turn toward you when the topic became",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.77,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s070",
+   "start": 196.4,
+   "end": 200.4,
+   "line": "personal? Did she cross away after a question landed badly?",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 2.2,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s071",
+   "start": 200.4,
+   "end": 204.18,
+   "line": "That movement tells you more than the pose she started with.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 2.08,
+     "name": "counter",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s072",
+   "start": 204.18,
+   "end": 206.82,
+   "line": "A poised woman is not automatically distant,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.45,
+     "name": "pop",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s073",
+   "start": 206.82,
+   "end": 210.12,
+   "line": "and a crossed leg is not a locked door.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.82,
+     "name": "blip",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s074",
+   "start": 210.12,
+   "end": 212.5,
+   "line": "It is one line in a longer sentence.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.31,
+     "name": "pop",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s075",
+   "start": 212.5,
+   "end": 215.58,
+   "line": "Style three: open and grounded.",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "ding",
+     "gain": -28,
+     "seed": 3
+    },
+    {
+     "at": 1.69,
+     "name": "blip",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s076",
+   "start": 215.58,
+   "end": 219.24,
+   "line": "Feet flat. Knees in a natural position.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 2.01,
+     "name": "tick",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s077",
+   "start": 219.24,
+   "end": 223.0,
+   "line": "Arms unguarded. Bag down instead of held like a shield.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 2.07,
+     "name": "swish",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s078",
+   "start": 223.0,
+   "end": 224.98,
+   "line": "This can look like ease.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 1
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s079",
+   "start": 224.98,
+   "end": 228.46,
+   "line": "She is not shrinking into the chair, and she is not performing",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.91,
+     "name": "thud",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s080",
+   "start": 228.46,
+   "end": 231.62,
+   "line": "neatness for the room. She may feel comfortable with the",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.74,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s081",
+   "start": 231.62,
+   "end": 234.8,
+   "line": "setting, comfortable with herself, or comfortable enough",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.75,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s082",
+   "start": 234.8,
+   "end": 238.26,
+   "line": "with you to stop managing every inch of space.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.9,
+     "name": "counter",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s083",
+   "start": 238.26,
+   "end": 241.04,
+   "line": "Open posture also changes how people receive us.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.53,
+     "name": "pop",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s084",
+   "start": 241.04,
+   "end": 244.1,
+   "line": "McGinley and colleagues, in nineteen seventy-five,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.68,
+     "name": "blip",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s085",
+   "start": 244.1,
+   "end": 247.52,
+   "line": "found that an open body position produced more",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.88,
+     "name": "pop",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s086",
+   "start": 247.52,
+   "end": 250.68,
+   "line": "favorable reception and more opinion change than",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.74,
+     "name": "blip",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s087",
+   "start": 250.68,
+   "end": 252.88,
+   "line": "a closed position in their study.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.21,
+     "name": "tick",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s088",
+   "start": 252.88,
+   "end": 256.02,
+   "line": "That was a narrow study, not a law.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.73,
+     "name": "swish",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s089",
+   "start": 256.02,
+   "end": 258.76,
+   "line": "Openness tends to read warmer than contraction,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.51,
+     "name": "paper",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s090",
+   "start": 258.76,
+   "end": 262.58,
+   "line": "but grounded does not always mean interested in you.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 2.1,
+     "name": "thud",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s091",
+   "start": 262.58,
+   "end": 264.48,
+   "line": "She may sit this way with everyone.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 7
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s092",
+   "start": 264.48,
+   "end": 267.78,
+   "line": "The clue becomes stronger when openness increases",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.81,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s093",
+   "start": 267.78,
+   "end": 269.3,
+   "line": "around you over time.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s094",
+   "start": 269.3,
+   "end": 272.64,
+   "line": "If these videos help you read people with more care",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.84,
+     "name": "pop",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s095",
+   "start": 272.64,
+   "end": 275.92,
+   "line": "and less guessing, subscribe and stay with us.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.8,
+     "name": "blip",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s096",
+   "start": 275.92,
+   "end": 278.46,
+   "line": "We are only halfway through the chair.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s097",
+   "start": 278.46,
+   "end": 280.36,
+   "line": "Style four: leaning in.",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "ding",
+     "gain": -28,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s098",
+   "start": 280.36,
+   "end": 282.3,
+   "line": "Her elbows come toward the table.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 7
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s099",
+   "start": 282.3,
+   "end": 284.76,
+   "line": "Her shoulders turn. Her face gets closer",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.35,
+     "name": "swish",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s100",
+   "start": 284.76,
+   "end": 288.14,
+   "line": "when you speak. This is one of the clearest momentary",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.86,
+     "name": "paper",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s101",
+   "start": 288.14,
+   "end": 291.62,
+   "line": "signals, because she is reducing distance instead of protecting",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.91,
+     "name": "thud",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s102",
+   "start": 291.62,
+   "end": 294.44,
+   "line": "it. Burgoon and colleagues, in nineteen eighty-four,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.55,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s103",
+   "start": 294.44,
+   "end": 297.6,
+   "line": "found that forward lean, together with closer",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.74,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s104",
+   "start": 297.6,
+   "end": 300.7,
+   "line": "proximity, eye contact, and smiling,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.7,
+     "name": "counter",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s105",
+   "start": 300.7,
+   "end": 303.44,
+   "line": "tended to communicate intimacy, attraction,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.51,
+     "name": "pop",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s106",
+   "start": 303.44,
+   "end": 305.68,
+   "line": "and trust to observers.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.23,
+     "name": "blip",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s107",
+   "start": 305.68,
+   "end": 308.84,
+   "line": "Notice the word together. A lean by itself",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.74,
+     "name": "pop",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s108",
+   "start": 308.84,
+   "end": 312.02,
+   "line": "is not a confession. She may be trying to hear you",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.75,
+     "name": "blip",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s109",
+   "start": 312.02,
+   "end": 315.38,
+   "line": "in a loud cafe. She may lean toward every",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.85,
+     "name": "tick",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s110",
+   "start": 315.38,
+   "end": 319.0,
+   "line": "interesting story. She may be excited by the topic,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.99,
+     "name": "swish",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s111",
+   "start": 319.0,
+   "end": 322.18,
+   "line": "not by you. But when the lean arrives with",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.75,
+     "name": "paper",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s112",
+   "start": 322.18,
+   "end": 324.42,
+   "line": "eye contact, questions, laughter,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.23,
+     "name": "thud",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s113",
+   "start": 324.42,
+   "end": 327.64,
+   "line": "and a body that stays turned toward you after the",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.77,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s114",
+   "start": 327.64,
+   "end": 330.84,
+   "line": "funny part ends, it can signal engagement.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.76,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s115",
+   "start": 330.84,
+   "end": 334.34,
+   "line": "The respectful response is simple: meet her energy without",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.93,
+     "name": "counter",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s116",
+   "start": 334.34,
+   "end": 337.04,
+   "line": "crowding her. Lean in a little.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.49,
+     "name": "pop",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s117",
+   "start": 337.04,
+   "end": 340.22,
+   "line": "Listen better. Then give her room to choose the",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.75,
+     "name": "blip",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s118",
+   "start": 340.22,
+   "end": 343.58,
+   "line": "distance again. Attraction grows in that freedom.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.85,
+     "name": "pop",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s119",
+   "start": 343.58,
+   "end": 345.86,
+   "line": "If you chase every inch she gives,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.25,
+     "name": "blip",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s120",
+   "start": 345.86,
+   "end": 349.36,
+   "line": "the signal can disappear because the comfort disappears.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.93,
+     "name": "tick",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s121",
+   "start": 349.36,
+   "end": 353.0,
+   "line": "Watch whether she returns to the lean after looking away,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 2.0,
+     "name": "swish",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s122",
+   "start": 353.0,
+   "end": 355.46,
+   "line": "laughing, or taking a sip.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.35,
+     "name": "paper",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s123",
+   "start": 355.46,
+   "end": 359.06,
+   "line": "Returning is often more informative than arriving.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.98,
+     "name": "thud",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s124",
+   "start": 359.06,
+   "end": 362.2,
+   "line": "Style five: leaning back and taking space.",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "ding",
+     "gain": -28,
+     "seed": 3
+    },
+    {
+     "at": 1.73,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s125",
+   "start": 362.2,
+   "end": 364.06,
+   "line": "One arm along the sofa.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s126",
+   "start": 364.06,
+   "end": 366.54,
+   "line": "Legs relaxed. Chest open.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.36,
+     "name": "counter",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s127",
+   "start": 366.54,
+   "end": 368.96,
+   "line": "She looks like the chair belongs to her.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.33,
+     "name": "pop",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s128",
+   "start": 368.96,
+   "end": 371.2,
+   "line": "This can read as assurance.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.23,
+     "name": "blip",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s129",
+   "start": 371.2,
+   "end": 374.6,
+   "line": "She may feel at home in the setting, secure in herself,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.87,
+     "name": "pop",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s130",
+   "start": 374.6,
+   "end": 377.78,
+   "line": "or comfortable enough not to perform smallness.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.75,
+     "name": "blip",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s131",
+   "start": 377.78,
+   "end": 381.24,
+   "line": "Research on expansive posture helps explain why men",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.9,
+     "name": "tick",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s132",
+   "start": 381.24,
+   "end": 384.42,
+   "line": "notice it. Vacharkulksemsuk and colleagues,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.75,
+     "name": "swish",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s133",
+   "start": 384.42,
+   "end": 387.56,
+   "line": "in twenty sixteen, found that expansive,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.73,
+     "name": "paper",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s134",
+   "start": 387.56,
+   "end": 390.26,
+   "line": "open displays made people appear more dominant",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.48,
+     "name": "thud",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s135",
+   "start": 390.26,
+   "end": 393.62,
+   "line": "and open, and in dating field studies they",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.85,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s136",
+   "start": 393.62,
+   "end": 396.4,
+   "line": "were associated with greater romantic desirability.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.53,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s137",
+   "start": 396.4,
+   "end": 399.44,
+   "line": "Korner and colleagues, in twenty twenty-two,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.67,
+     "name": "counter",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s138",
+   "start": 399.44,
+   "end": 402.24,
+   "line": "reviewed one hundred twenty-eight experiments",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.54,
+     "name": "pop",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s139",
+   "start": 402.24,
+   "end": 405.52,
+   "line": "and found expansive or upright postures",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.8,
+     "name": "blip",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s140",
+   "start": 405.52,
+   "end": 408.7,
+   "line": "could increase self-reported confidence compared with",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.75,
+     "name": "pop",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s141",
+   "start": 408.7,
+   "end": 411.3,
+   "line": "contractive or slumped postures.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.43,
+     "name": "blip",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s142",
+   "start": 411.3,
+   "end": 414.78,
+   "line": "But no hormone magic: posture does not prove",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.91,
+     "name": "tick",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s143",
+   "start": 414.78,
+   "end": 419.16,
+   "line": "testosterone, cortisol, or a dominant personality.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 2.41,
+     "name": "swish",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s144",
+   "start": 419.16,
+   "end": 421.84,
+   "line": "She may be tired, sore, warm,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.47,
+     "name": "paper",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s145",
+   "start": 421.84,
+   "end": 423.72,
+   "line": "or simply trust the room.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s146",
+   "start": 423.72,
+   "end": 425.66,
+   "line": "Taking space can be confidence.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s147",
+   "start": 425.66,
+   "end": 429.02,
+   "line": "It can also be rest. Your job is not to compete",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.85,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s148",
+   "start": 429.02,
+   "end": 432.42,
+   "line": "for the sofa. Notice whether her openness includes",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.87,
+     "name": "counter",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s149",
+   "start": 432.42,
+   "end": 435.08,
+   "line": "you: eye contact, turned knees,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.46,
+     "name": "pop",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s150",
+   "start": 435.08,
+   "end": 438.4,
+   "line": "relaxed hands, and conversation that keeps inviting you",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.83,
+     "name": "blip",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s151",
+   "start": 438.4,
+   "end": 442.46,
+   "line": "closer. Space by itself is not intimacy.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 2.23,
+     "name": "pop",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s152",
+   "start": 442.46,
+   "end": 445.28,
+   "line": "Space plus attention can be.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.55,
+     "name": "blip",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s153",
+   "start": 445.28,
+   "end": 447.48,
+   "line": "Style six: perched on the edge.",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "ding",
+     "gain": -28,
+     "seed": 3
+    },
+    {
+     "at": 1.21,
+     "name": "tick",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s154",
+   "start": 447.48,
+   "end": 450.42,
+   "line": "She sits like the chair is temporary.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.62,
+     "name": "swish",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s155",
+   "start": 450.42,
+   "end": 453.12,
+   "line": "Feet ready. Bag still on her shoulder.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.48,
+     "name": "paper",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s156",
+   "start": 453.12,
+   "end": 455.44,
+   "line": "Weight forward, but not toward you...",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.28,
+     "name": "thud",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s157",
+   "start": 455.44,
+   "end": 458.9,
+   "line": "toward the exit, the clock, or the next obligation.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.9,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s158",
+   "start": 458.9,
+   "end": 460.52,
+   "line": "This can signal alertness.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s159",
+   "start": 460.52,
+   "end": 463.28,
+   "line": "She may be eager and energized,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.52,
+     "name": "counter",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s160",
+   "start": 463.28,
+   "end": 467.38,
+   "line": "ready for the plan to begin. Or she may be unsettled,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 2.26,
+     "name": "pop",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s161",
+   "start": 467.38,
+   "end": 469.86,
+   "line": "rushed, cold, in pain,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.36,
+     "name": "blip",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s162",
+   "start": 469.86,
+   "end": 472.86,
+   "line": "or unsure whether she wants to stay.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.65,
+     "name": "pop",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s163",
+   "start": 472.86,
+   "end": 476.1,
+   "line": "Context decides. On a first coffee, perching for two",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.78,
+     "name": "blip",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s164",
+   "start": 476.1,
+   "end": 478.82,
+   "line": "minutes means little. Perching for forty minutes",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.5,
+     "name": "tick",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s165",
+   "start": 478.82,
+   "end": 482.8,
+   "line": "while checking the door means the setting is not landing.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 2.19,
+     "name": "swish",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s166",
+   "start": 482.8,
+   "end": 485.36,
+   "line": "But do not make it personal too quickly.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.41,
+     "name": "paper",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s167",
+   "start": 485.36,
+   "end": 488.46,
+   "line": "She may have a train, a child, a work message,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.7,
+     "name": "thud",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s168",
+   "start": 488.46,
+   "end": 491.64,
+   "line": "a headache, or a chair that hurts her back.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.75,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s169",
+   "start": 491.64,
+   "end": 494.16,
+   "line": "Ask what would make this easier: water,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.39,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s170",
+   "start": 494.16,
+   "end": 496.78,
+   "line": "a better seat, or leaving soon.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.44,
+     "name": "counter",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s171",
+   "start": 496.78,
+   "end": 500.1,
+   "line": "If she settles after you make space, the pose was comfort,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.83,
+     "name": "pop",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s172",
+   "start": 500.1,
+   "end": 502.62,
+   "line": "not character. Style seven:",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "ding",
+     "gain": -28,
+     "seed": 3
+    },
+    {
+     "at": 1.39,
+     "name": "blip",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s173",
+   "start": 502.62,
+   "end": 506.16,
+   "line": "legs tucked under, or curled sideways on the sofa.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.95,
+     "name": "pop",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s174",
+   "start": 506.16,
+   "end": 509.08,
+   "line": "This is the one most men misread.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.61,
+     "name": "blip",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s175",
+   "start": 509.08,
+   "end": 511.62,
+   "line": "She pulls her feet up, turns sideways,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.4,
+     "name": "tick",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s176",
+   "start": 511.62,
+   "end": 515.28,
+   "line": "hugs a cushion, and becomes smaller in the corner of the couch.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 2.01,
+     "name": "swish",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s177",
+   "start": 515.28,
+   "end": 517.1,
+   "line": "Some men call it childish.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s178",
+   "start": 517.1,
+   "end": 519.5,
+   "line": "Some call it closed. Often,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.32,
+     "name": "thud",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s179",
+   "start": 519.5,
+   "end": 522.5,
+   "line": "it is neither. In an informal setting,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.65,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s180",
+   "start": 522.5,
+   "end": 525.2,
+   "line": "tucking in can accompany comfort-seeking,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.49,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s181",
+   "start": 525.2,
+   "end": 528.92,
+   "line": "playfulness, warmth, or the feeling of being at home.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 2.05,
+     "name": "counter",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s182",
+   "start": 528.92,
+   "end": 531.62,
+   "line": "She is not presenting herself to a room anymore.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.49,
+     "name": "pop",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s183",
+   "start": 531.62,
+   "end": 533.92,
+   "line": "She is choosing softness.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.26,
+     "name": "blip",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s184",
+   "start": 533.92,
+   "end": 536.66,
+   "line": "Clothing, flexibility, temperature, furniture,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.51,
+     "name": "pop",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s185",
+   "start": 536.66,
+   "end": 540.24,
+   "line": "and habit matter. But when it appears after formality",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.97,
+     "name": "blip",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s186",
+   "start": 540.24,
+   "end": 543.38,
+   "line": "melts, it can be a quiet sign of ease.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.73,
+     "name": "tick",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s187",
+   "start": 543.38,
+   "end": 544.86,
+   "line": "Do not tease her for it.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s188",
+   "start": 544.86,
+   "end": 547.1,
+   "line": "Do not treat smaller as weaker.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.23,
+     "name": "paper",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s189",
+   "start": 547.1,
+   "end": 549.34,
+   "line": "Notice whether her face, voice,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.23,
+     "name": "thud",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s190",
+   "start": 549.34,
+   "end": 553.04,
+   "line": "and attention stay open while her legs tuck in.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 2.03,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s191",
+   "start": 553.04,
+   "end": 556.24,
+   "line": "A curled body with warm eye contact is not",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.76,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s192",
+   "start": 556.24,
+   "end": 559.42,
+   "line": "a closed person. It may be a comfortable one.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.75,
+     "name": "counter",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s193",
+   "start": 559.42,
+   "end": 562.48,
+   "line": "The question is whether she is curling toward the conversation",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.68,
+     "name": "pop",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s194",
+   "start": 562.48,
+   "end": 564.44,
+   "line": "or away from it.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s195",
+   "start": 564.44,
+   "end": 567.86,
+   "line": "Now here is the real tell, and it is not a style.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.88,
+     "name": "pop",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s196",
+   "start": 567.86,
+   "end": 571.0,
+   "line": "It is change. How does she sit with strangers,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.73,
+     "name": "blip",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s197",
+   "start": 571.0,
+   "end": 573.82,
+   "line": "with friends, at work, when she is tired,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.55,
+     "name": "tick",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s198",
+   "start": 573.82,
+   "end": 577.2,
+   "line": "and when she is with you? That is her baseline.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.86,
+     "name": "swish",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s199",
+   "start": 577.2,
+   "end": 580.3,
+   "line": "Then watch what changes when the topic changes.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.7,
+     "name": "paper",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s200",
+   "start": 580.3,
+   "end": 583.16,
+   "line": "Distance matters too. Sorokowska and colleagues,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.57,
+     "name": "thud",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s201",
+   "start": 583.16,
+   "end": 586.432,
+   "line": "in twenty seventeen, studied eight thousand nine",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.8,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s202",
+   "start": 586.432,
+   "end": 590.0,
+   "line": "hundred forty-three people in forty-two countries:",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.96,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s203",
+   "start": 590.0,
+   "end": 592.88,
+   "line": "preferred distance varied by relationship, age,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.58,
+     "name": "counter",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s204",
+   "start": 592.88,
+   "end": 596.04,
+   "line": "gender, and culture. Notice closeness versus her",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.74,
+     "name": "pop",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s205",
+   "start": 596.04,
+   "end": 599.42,
+   "line": "normal, not inches. Mirroring can also appear",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.86,
+     "name": "blip",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s206",
+   "start": 599.42,
+   "end": 601.6,
+   "line": "naturally. Chartrand and Bargh,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s207",
+   "start": 601.6,
+   "end": 604.8,
+   "line": "in nineteen ninety-nine, described the chameleon",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.76,
+     "name": "blip",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s208",
+   "start": 604.8,
+   "end": 608.16,
+   "line": "effect: people often match posture and mannerisms without",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.85,
+     "name": "tick",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s209",
+   "start": 608.16,
+   "end": 611.58,
+   "line": "noticing, and being mimicked can make interaction feel",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.88,
+     "name": "swish",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s210",
+   "start": 611.58,
+   "end": 615.36,
+   "line": "smoother. Do not copy her like a trick.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 2.08,
+     "name": "paper",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s211",
+   "start": 615.36,
+   "end": 618.5,
+   "line": "Natural rapport is quieter than technique.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.73,
+     "name": "thud",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s212",
+   "start": 618.5,
+   "end": 621.02,
+   "line": "And if she keeps shifting, tapping a foot,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.39,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s213",
+   "start": 621.02,
+   "end": 624.26,
+   "line": "or re-crossing her legs, remember that movement can accompany",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.78,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s214",
+   "start": 624.26,
+   "end": 627.28,
+   "line": "energy, impatience, excitement,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.66,
+     "name": "counter",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s215",
+   "start": 627.28,
+   "end": 630.58,
+   "line": "discomfort, caffeine, pain, or a simple need to",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.82,
+     "name": "pop",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s216",
+   "start": 630.58,
+   "end": 633.3,
+   "line": "move. It is not a diagnosis.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.5,
+     "name": "blip",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s217",
+   "start": 633.3,
+   "end": 636.8,
+   "line": "Transitions matter more than isolated frames:",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.93,
+     "name": "pop",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s218",
+   "start": 636.8,
+   "end": 640.36,
+   "line": "relaxed to tight, angled away to turned in,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.96,
+     "name": "blip",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s219",
+   "start": 640.36,
+   "end": 644.06,
+   "line": "perched to settled. That is where the story lives.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 2.03,
+     "name": "tick",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s220",
+   "start": 644.06,
+   "end": 647.84,
+   "line": "So, can you determine her personality by how she sits?",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 2.08,
+     "name": "swish",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s221",
+   "start": 647.84,
+   "end": 650.84,
+   "line": "You can notice presentation, comfort,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.65,
+     "name": "paper",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s222",
+   "start": 650.84,
+   "end": 654.02,
+   "line": "attention, and change. You cannot reduce a person to",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.75,
+     "name": "thud",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s223",
+   "start": 654.02,
+   "end": 657.08,
+   "line": "a chair. Knees together may be polish.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.68,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s224",
+   "start": 657.08,
+   "end": 659.64,
+   "line": "Crossed and angled may be poise.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.41,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s225",
+   "start": 659.64,
+   "end": 661.52,
+   "line": "Open and grounded may be ease.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 1
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s226",
+   "start": 661.52,
+   "end": 664.26,
+   "line": "Leaning in may be engagement.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "thud",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.51,
+     "name": "pop",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s227",
+   "start": 664.26,
+   "end": 667.12,
+   "line": "Leaning back may be assurance or rest.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "chairscrape",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.57,
+     "name": "blip",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s228",
+   "start": 667.12,
+   "end": 670.26,
+   "line": "Perched may be readiness or discomfort.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "footstep",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.73,
+     "name": "pop",
+     "gain": -22,
+     "seed": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s229",
+   "start": 670.26,
+   "end": 672.98,
+   "line": "Tucked in may be softness and home.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "counter",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 1.5,
+     "name": "blip",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s230",
+   "start": 672.98,
+   "end": 675.34,
+   "line": "The mature move is always the same:",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 6
+    },
+    {
+     "at": 1.3,
+     "name": "tick",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s231",
+   "start": 675.34,
+   "end": 678.7,
+   "line": "read the cluster, compare the baseline, make space,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 7
+    },
+    {
+     "at": 1.85,
+     "name": "swish",
+     "gain": -22,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s232",
+   "start": 678.7,
+   "end": 682.06,
+   "line": "ask when unsure, and believe her words over your",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "pop",
+     "gain": -21,
+     "seed": 1
+    },
+    {
+     "at": 1.85,
+     "name": "paper",
+     "gain": -22,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s233",
+   "start": 682.06,
+   "end": 685.62,
+   "line": "interpretation. Which sitting style do you notice most,",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "blip",
+     "gain": -21,
+     "seed": 2
+    },
+    {
+     "at": 1.96,
+     "name": "thud",
+     "gain": -22,
+     "seed": 4
+    },
+    {
+     "at": 0.4,
+     "name": "shimmer",
+     "gain": -29,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s234",
+   "start": 685.62,
+   "end": 687.9,
+   "line": "and which one have you misread?",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "tick",
+     "gain": -21,
+     "seed": 3
+    },
+    {
+     "at": 1.25,
+     "name": "chairscrape",
+     "gain": -22,
+     "seed": 5
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s235",
+   "start": 687.9,
+   "end": 691.1,
+   "line": "Tell me in the comments. Subscribe for the next one.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "swish",
+     "gain": -21,
+     "seed": 4
+    },
+    {
+     "at": 1.76,
+     "name": "footstep",
+     "gain": -22,
+     "seed": 6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -40
+   }
+  },
+  {
+   "id": "s236",
+   "start": 691.1,
+   "end": 695.63,
+   "line": "Next, five things her voice does when she likes you.",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "paper",
+     "gain": -21,
+     "seed": 5
+    },
+    {
+     "at": 2.49,
+     "name": "counter",
+     "gain": -22,
+     "seed": 2
+    },
+    {
+     "at": 0.4,
+     "name": "shimmer",
+     "gain": -29,
+     "seed": 2
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -40
+   }
+  }
+ ]
+}
