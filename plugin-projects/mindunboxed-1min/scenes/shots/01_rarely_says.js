@@ -11,6 +11,6 @@ registerShot('s001', { draw(g, t, info) {
   drawWoman(g, t, { x: 1270, y: GY, pose: wp, expr: 'happy', talk: 0.3+0.35*Math.abs(Math.sin(t*9)), look: [-0.6,0] });
   cafeTable(g, t);
   speechBubble(g, t, { str: 'I FEEL SAFE WITH YOU', x: 1270, y: 300, at: 0.9 });
-  seg(g, [[1010,352],[1530,248]], 9, RED);
+  if (t > 0.85) seg(g, [[1010,352],[1530,248]], 9, RED);
   beatLabel(g, t, 'SHE RARELY SAYS IT', WHITE);
 } });
