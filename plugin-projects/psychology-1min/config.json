@@ -1,0 +1,23 @@
+{
+ "aspect": "16:9",
+ "bars": 0,
+ "captions": false,
+ "duration": 60.27,
+ "fadeIn": 0.25,
+ "fadeOut": 0.6,
+ "fps": 24,
+ "loudness": -14,
+ "music": {
+  "enabled": true,
+  "gainDb": -18
+ },
+ "resolution": "720p",
+ "script": "input/script.txt",
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "style": "storybook",
+ "title": "5 Truths About People Who Always Keep Their Phone on Silent",
+ "voiceover": "input/voiceover.wav"
+}

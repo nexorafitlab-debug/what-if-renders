@@ -1,0 +1,650 @@
+{
+ "title": "5 Truths About People Who Always Keep Their Phone on Silent",
+ "duration": 60.27,
+ "note": "Synced to timeline/sentences.json + words.json (voiceover 60.27s). bars 0 = NO letterbox. Score flips: 0->1 at 37.9 (s014 local 2.28), 1->2 at 53.2 (s020 local 1.26). Stat pop s017 starts 43.80 on 'twenty'.",
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.38,
+   "line": "You sit at dinner, or at work.",
+   "scene": "Dinner wide: Milo + June seated, June chatting, Milo listens; Milo phone face down",
+   "set": "dinner_restaurant",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s002",
+   "start": 2.38,
+   "end": 4.96,
+   "line": "Your phone is face down. Silent.",
+   "scene": "Table close slow push: Milo phone face down, silent badge pops on 'Silent'; June phone lights up",
+   "set": "dinner_restaurant",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -20
+    },
+    {
+     "at": 1.64,
+     "name": "tick",
+     "gain": -20
+    },
+    {
+     "at": 0.9,
+     "name": "phonebuzz",
+     "gain": -20,
+     "dur": 1.2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s003",
+   "start": 4.96,
+   "end": 7.04,
+   "line": "It has been silent all day...",
+   "scene": "Bedroom dawn: Milo sits up on bed, stretches; phone silent beside him; sticker SILENT ALL DAY",
+   "set": "bedroom_nightstand",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -22
+    },
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s004",
+   "start": 7.04,
+   "end": 10.08,
+   "line": "and you like it that way. Already nodding?",
+   "scene": "Dinner: June phone buzzes, she grabs it; Milo calm, nods to camera; sticker held",
+   "set": "dinner_restaurant",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -19
+    },
+    {
+     "at": 1.9,
+     "name": "pop",
+     "gain": -21
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s005",
+   "start": 10.08,
+   "end": 13.12,
+   "line": "This small habit says more than you think.",
+   "scene": "Presenter Milo to camera, explain gesture",
+   "set": "presenter_wall",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s006",
+   "start": 13.12,
+   "end": 16.98,
+   "line": "It can reveal how you guard your attention, and what you protect.",
+   "scene": "Living room: Milo reads on sofa, turns page; phone face down on coffee table",
+   "set": "living_room",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -22
+    },
+    {
+     "at": 2.2,
+     "name": "swish",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s007",
+   "start": 16.98,
+   "end": 19.92,
+   "line": "This is education, not medical advice.",
+   "scene": "Presenter, disclaimer pill on screen whole sentence",
+   "set": "presenter_wall",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -21
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s008",
+   "start": 19.92,
+   "end": 20.74,
+   "line": "Keep score.",
+   "scene": "Presenter points up; score pill YOUR SCORE: 0 pops in",
+   "set": "presenter_wall",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -19
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s009",
+   "start": 20.74,
+   "end": 23.96,
+   "line": "One point for every sign that sounds like you.",
+   "scene": "Presenter counts fingers 1-2-3 beside counting hand; score holds 0",
+   "set": "presenter_wall",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -20
+    },
+    {
+     "at": 1.2,
+     "name": "tick",
+     "gain": -20
+    },
+    {
+     "at": 2.1,
+     "name": "tick",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s010",
+   "start": 23.96,
+   "end": 27.14,
+   "line": "Sign one: you protect your focus.",
+   "scene": "Presenter one finger up; trait card SIGN 1 PROTECTS FOCUS; score 0",
+   "set": "presenter_wall",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -19
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s011",
+   "start": 27.14,
+   "end": 30.46,
+   "line": "Ward and colleagues, twenty seventeen, University of Texas,",
+   "scene": "Office: Milo typing, glowing silent phone on desk, Dev on his phone behind; citation card in",
+   "set": "office_desk",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -22
+    },
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -21
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s012",
+   "start": 30.46,
+   "end": 33.26,
+   "line": "found that even a silent phone on the desk",
+   "scene": "Office closer slow push: phone glow pulses, Milo glances at it; citation held",
+   "set": "office_desk",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "tick",
+     "gain": -21
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s013",
+   "start": 33.26,
+   "end": 35.62,
+   "line": "can lower your available brain power.",
+   "scene": "BRAIN POWER bar drains, Milo droops; citation held",
+   "set": "office_desk",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "tick",
+     "gain": -21
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s014",
+   "start": 35.62,
+   "end": 38.72,
+   "line": "Just seeing it can cost you real focus.",
+   "scene": "Milo slides phone into drawer, refocuses, smiles; score flips 0 to 1 at 37.9",
+   "set": "office_desk",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "swish",
+     "gain": -22
+    },
+    {
+     "at": 2.28,
+     "name": "pop",
+     "gain": -19
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s015",
+   "start": 38.72,
+   "end": 42.22,
+   "line": "Sign two: you know interruptions are expensive.",
+   "scene": "Presenter two fingers; trait card SIGN 2 INTERRUPTIONS ARE EXPENSIVE; score 1",
+   "set": "presenter_wall",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -19
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s016",
+   "start": 42.22,
+   "end": 43.8,
+   "line": "One interruption can take about",
+   "scene": "Office: Dev phone buzzes, Milo startled mid-typing, papers jump",
+   "set": "office_desk",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "phonebuzz",
+     "gain": -20,
+     "dur": 1.2
+    },
+    {
+     "at": 0.25,
+     "name": "tick",
+     "gain": -18
+    },
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s017",
+   "start": 43.8,
+   "end": 47.78,
+   "line": "twenty three minutes before your mind fully refocuses.",
+   "scene": "Stat pop 23 MIN TO REFOCUS lands on 'twenty three minutes'; Milo waits, clock spins",
+   "set": "presenter_wall",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s018",
+   "start": 47.78,
+   "end": 49.9,
+   "line": "Gloria Mark, UC Irvine.",
+   "scene": "Presenter points to citation card Gloria Mark UC Irvine; clock graphic",
+   "set": "presenter_wall",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -21
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s019",
+   "start": 49.9,
+   "end": 51.94,
+   "line": "So you check your phone when you choose...",
+   "scene": "Cafe: Milo calmly picks up phone, checks, smiles, puts it down; Rosa chats",
+   "set": "cafe_street",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "blip",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s020",
+   "start": 51.94,
+   "end": 53.8,
+   "line": "not when it demands.",
+   "scene": "Street: June + Rosa phones buzz, Milo walks past calm; score flips 1 to 2 at 53.2",
+   "set": "cafe_street",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -20
+    },
+    {
+     "at": 1.26,
+     "name": "pop",
+     "gain": -19
+    },
+    {
+     "at": 0.8,
+     "name": "phonebuzz",
+     "gain": -21,
+     "dur": 1.0
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s021",
+   "start": 53.8,
+   "end": 55.78,
+   "line": "That is only two of five.",
+   "scene": "Presenter points at sign dots 1-2 filled, 3-5 question marks; score 2",
+   "set": "presenter_wall",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -20
+    },
+    {
+     "at": 0.7,
+     "name": "pop",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s022",
+   "start": 55.78,
+   "end": 57.7,
+   "line": "How many points do you have so far?",
+   "scene": "Presenter shrug; comment card HOW MANY POINTS SO FAR?; score 2",
+   "set": "presenter_wall",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -19
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  },
+  {
+   "id": "s023",
+   "start": 57.7,
+   "end": 60.27,
+   "line": "Tell me in the comments.",
+   "scene": "Presenter points down, comment bubbles 0 1 2 float up; next-video tease pill; hold to end",
+   "set": "presenter_wall",
+   "bars": 0,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -20
+    },
+    {
+     "at": 0.7,
+     "name": "pop",
+     "gain": -20
+    },
+    {
+     "at": 1.1,
+     "name": "pop",
+     "gain": -20
+    },
+    {
+     "at": 1.7,
+     "name": "blip",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -38
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 23.96,
+   "mood": "calm",
+   "intensity": 0.35
+  },
+  {
+   "start": 23.96,
+   "end": 38.72,
+   "mood": "hopeful",
+   "intensity": 0.4
+  },
+  {
+   "start": 38.72,
+   "end": 53.8,
+   "mood": "calm",
+   "intensity": 0.4
+  },
+  {
+   "start": 53.8,
+   "end": 60.27,
+   "mood": "hopeful",
+   "intensity": 0.45
+  }
+ ]
+}
